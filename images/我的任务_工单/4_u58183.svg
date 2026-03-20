@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="200px" height="200px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="BGPattern" patternUnits="userSpaceOnUse" alignment="0 0" imageRepeat="None" />
+    <mask fill="white" id="Clip800">
+      <path d="M 24.70051916044802 34.19735426828232  L 100 100  L 0.43130714899674016 90.72231688714409  C 2.380943813007521 69.7986906101319  10.87257859092171 50.02098467686361  24.70051916044802 34.19735426828232  Z " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <g transform="matrix(1 0 0 1 -28 -70 )">
+    <path d="M 24.70051916044802 34.19735426828232  L 100 100  L 0.43130714899674016 90.72231688714409  C 2.380943813007521 69.7986906101319  10.87257859092171 50.02098467686361  24.70051916044802 34.19735426828232  Z " fill-rule="nonzero" fill="rgba(231, 231, 231, 1)" stroke="none" transform="matrix(1 0 0 1 28 70 )" class="fill" />
+    <path d="M 24.70051916044802 34.19735426828232  L 100 100  L 0.43130714899674016 90.72231688714409  C 2.380943813007521 69.7986906101319  10.87257859092171 50.02098467686361  24.70051916044802 34.19735426828232  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 28 70 )" class="stroke" mask="url(#Clip800)" />
+  </g>
+</svg>
